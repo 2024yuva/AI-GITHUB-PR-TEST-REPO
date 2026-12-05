@@ -50,7 +50,9 @@ When an eligible pull request event occurs, the workflow retrieves the associate
 - Implemented configurable diff-size limits to control the amount of code submitted for analysis.
 
 ## Screenshot
-<img width="1860" height="845" alt="image" src="https://github.com/user-attachments/assets/a1fba96c-ec86-415f-9a12-40438b4ae97a" />
+
+<img width="1926" height="816" alt="image" src="https://github.com/user-attachments/assets/26c5c786-6bad-4e32-9bfe-d369f6445048" />
+
 
 ## 4. Security and Reliability
 
